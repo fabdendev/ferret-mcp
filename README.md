@@ -40,25 +40,9 @@ To enable AI-powered tools (`deep`, `ask`), set your API key:
 claude mcp add ferret -e FERRET_LLM_API_KEY=sk-ant-... -- uvx ferret-mcp
 ```
 
-### Claude Desktop
+### Claude Desktop / Cursor / Windsurf / any MCP client
 
-Add to `claude_desktop_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "ferret": {
-      "command": "uvx",
-      "args": ["ferret-mcp"],
-      "env": {
-        "FERRET_LLM_API_KEY": "sk-ant-..."
-      }
-    }
-  }
-}
-```
-
-### Cursor / Windsurf / any MCP client
+Add to your MCP config file (`claude_desktop_config.json`, `.cursor/mcp.json`, etc.):
 
 ```json
 {
