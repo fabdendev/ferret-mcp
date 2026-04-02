@@ -81,7 +81,7 @@ uv run ferret-mcp
 | `api_surface` | REST endpoints, MCP tools, CLI commands, GraphQL, gRPC, exports |
 | `full_extraction` | All of the above in one comprehensive report |
 
-### AI-Powered (~$0.02/report with Haiku)
+### AI-Powered (~$0.09/report with Haiku)
 
 | Tool | Description |
 |------|-------------|
