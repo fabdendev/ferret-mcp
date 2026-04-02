@@ -10,7 +10,7 @@ An [MCP](https://modelcontextprotocol.io/) server that extracts complete knowled
 
 Works with any MCP client: [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Claude Desktop](https://claude.ai), [Cursor](https://cursor.sh), and more.
 
-**Give it a repo, get a senior engineer's analysis in 30 seconds for $0.02.**
+**Give it a repo, get a senior engineer's analysis in 30 seconds for ~$0.09.**
 
 ## Quickstart
 
