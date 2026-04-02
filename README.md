@@ -1,6 +1,14 @@
 # Ferret MCP
 
-MCP server that extracts complete knowledge from any codebase — architecture, patterns, dependencies, API surface. Combines static analysis with AI-powered deep interpretation.
+[![PyPI version](https://img.shields.io/pypi/v/ferret-mcp)](https://pypi.org/project/ferret-mcp/)
+[![Downloads](https://static.pepy.tech/badge/ferret-mcp/month)](https://pepy.tech/project/ferret-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
+[![Tests](https://github.com/fabdendev/ferret-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/fabdendev/ferret-mcp/actions/workflows/tests.yml)
+
+An [MCP](https://modelcontextprotocol.io/) server that extracts complete knowledge from any codebase — architecture, patterns, dependencies, API surface. Combines static analysis with AI-powered deep interpretation.
+
+Works with any MCP client: [Claude Code](https://docs.anthropic.com/en/docs/claude-code), [Claude Desktop](https://claude.ai), [Cursor](https://cursor.sh), and more.
 
 **Give it a repo, get a senior engineer's analysis in 30 seconds for $0.02.**
 
