@@ -29,4 +29,13 @@ jobs:
         run: uv run ruff check ferret_mcp/
 
       - name: Import check
-        run: uv run python -c "from ferret_mcp.server import mcp; print(f'Loaded {len(mcp._tool_manager._tools)} tools')"
+        run: uv run python -c "from ferret_mcp.server import mcp; print('Server loaded OK')"
+
+      - name: Smoke test (scan)
+        run: uv run python -c "
+          from ferret_mcp.scanner import scan_repo, format_scan;
+          scan = scan_repo('.');
+          assert scan.total_files > 0, 'No files found';
+          print(f'Scan OK: {scan.total_files} files');
+          "
+
