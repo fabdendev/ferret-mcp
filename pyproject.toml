@@ -1,6 +1,6 @@
 [project]
 name = "ferret-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server that extracts complete knowledge from any codebase — architecture, patterns, dependencies, API surface"
 license = {text = "MIT"}
 keywords = ["mcp", "code-analysis", "reverse-engineering", "architecture", "knowledge-extraction"]
